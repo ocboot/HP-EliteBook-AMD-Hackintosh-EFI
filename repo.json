@@ -1,0 +1,29 @@
+{
+  "repo": "HP-EliteBook-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "HP EliteBook AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP EliteBook AMD (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "hp",
+    "elitebook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/HP/EliteBook/745 G6",
+      "slug": "hp-elitebook-735-745-755-g6-r7-efi",
+      "title_en": "HP EliteBook 735 745 755 G6 AMD R7 PRO 3700U",
+      "folder": "HP-EliteBook-735-745-755-G6-AMD-R7-PRO-3700U",
+      "version": "1.0.8"
+    }
+  ]
+}
