@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HP EliteBook 735 745 755 G6 AMD R7 PRO 3700U** — [EFI Download](https://github.com/ocboot/HP-EliteBook-AMD-Hackintosh-EFI/releases/download/latest/HP-EliteBook-735-745-755-G6-AMD-R7-PRO-3700U-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-735-745-755-g6-r7-efi/)
+- **HP EliteBook 735 745 755 G6 AMD R7 PRO 3700U** — [EFI Download](https://github.com/ocboot/HP-EliteBook-AMD-Hackintosh-EFI/releases/download/latest/HP-EliteBook-735-745-755-G6-AMD-R7-PRO-3700U-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-735-745-755-g6-r7-hackintosh-efi/)
 
 ## Installation Guide
 
